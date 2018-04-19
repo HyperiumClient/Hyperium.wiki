@@ -1,1 +1,5 @@
-Welcome to the Hyperium wiki!
+# Welcome to the Hyperium wiki!
+
+### Addon development
+
+### Troubleshooting
