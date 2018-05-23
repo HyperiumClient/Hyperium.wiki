@@ -29,4 +29,4 @@ First run gradle task called `setupDecompWorkspace` in Gradle tab > tasks > forg
 
 > **IntelliJ Users** <br />
 > Run forgegradle task called `genIntellijRuns` in order for it to generate `Minecraft client` run task. <br />
-> Click on task dropdown, Edit configurations and set module of Minecraft client task to <YourProjectName>_main
+> Click on task dropdown, Edit configurations and set module of Minecraft client task to projectName_main
