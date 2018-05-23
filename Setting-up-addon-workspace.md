@@ -3,9 +3,9 @@ this require basic knowledge of gradle, java and intellij.
 
 ## Video tutorials
 
-[https://www.youtube.com/watch?v=RXTIFdoNA8c&t=1s](Setting up workspace)
+[Setting up workspace](https://www.youtube.com/watch?v=RXTIFdoNA8c&t=1s)
 
-[https://www.youtube.com/watch?v=qyF95HwBHa8](Making commands)
+[Making commands](https://www.youtube.com/watch?v=qyF95HwBHa8)
 
 ## Cloning
 
